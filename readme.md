@@ -20,9 +20,6 @@
   <a href="https://github.com/codeman008/Excellent_person_blog/commits/main">
     <img src="https://img.shields.io/github/last-commit/codeman008/Excellent_person_blog?style=flat-square" alt="Last Commit" />
   </a>
-  <a href="https://github.com/codeman008/Excellent_person_blog">
-    <img src="https://raw.githubusercontent.com/codeman008/Excellent_person_blog/traffic-data/badge.svg" alt="Repository Views" />
-  </a>
 </p>
 
 ---
